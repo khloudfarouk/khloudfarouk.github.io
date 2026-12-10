@@ -1,5 +1,5 @@
 /* سكينة — كاش بسيط عشان التطبيق يفتح بدون نت بعد أول زيارة */
-const CACHE = 'sakina-v6';
+const CACHE = 'sakina-v7';
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
