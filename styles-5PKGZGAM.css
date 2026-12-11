@@ -5,3 +5,7 @@
 /* عدّاد خلص: أول دوسة بتسأل قبل التصفير */
 .counter.ask{width:auto;min-width:54px;border-radius:99px;padding:0 12px;background:var(--gold-soft);color:var(--gold);box-shadow:none;font-size:0}
 .counter.ask::after{content:"متأكدة؟";font-size:12.5px;font-weight:600;white-space:nowrap;font-family:var(--ui)}
+
+/* خمس عدّادات: صفّين مرتّبين بدل سطر واحد بيتسحب */
+.counter-chips{flex-wrap:wrap;overflow:visible;scroll-snap-type:none;gap:6px}
+.counter-chip{flex:1 1 calc((100% - 12px) / 3);min-width:0;text-align:center;line-height:1.3}
